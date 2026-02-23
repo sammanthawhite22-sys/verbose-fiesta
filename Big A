@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Astra AI — Founder’s Portfolio</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0b0c10;
+      color: #e5e5e5;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background: #11131a;
+      border-radius: 10px;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+      border: 1px solid #232633;
+    }
+    h1, h2, h3 {
+      color: #f5f5f5;
+      margin-top: 0;
+    }
+    h1 {
+      font-size: 2.2rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin-top: 30px;
+      font-size: 1.4rem;
+      border-bottom: 1px solid #2f3344;
+      padding-bottom: 6px;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin-top: 18px;
+    }
+    .meta {
+      font-size: 0.95rem;
+      color: #b0b3c0;
+      margin-bottom: 20px;
+    }
+    .meta span {
+      display: inline-block;
+      margin-right: 18px;
+    }
+    .vision {
+      font-style: italic;
+      color: #c5c8ff;
+      margin-bottom: 20px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    blockquote {
+      margin: 20px 0;
+      padding: 14px 18px;
+      border-left: 3px solid #7f5af0;
+      background: #151826;
+      font-style: italic;
+      color: #d7d9ff;
+    }
+    .label {
+      font-weight: 600;
+      color: #e5e5ff;
+    }
+    code {
+      background: #1b1f2b;
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+    a {
+      color: #7f5af0;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>ASTRA AI — FOUNDER’S PORTFOLIO</h1>
+
+    <div class="meta">
+      <span><span class="label">Founder:</span> Sammantha White</span>
+      <span><span class="label">Location:</span> Arvin, California</span>
+      <span><span class="label">Contact:</span> <a href="mailto:Sammanthawhite22@gmail.com">Sammanthawhite22@gmail.com</a></span>
+    </div>
+
+    <p class="vision"><span class="label">Vision:</span> Engineering the future of predictable, safe, and empathetic AI.</p>
+
+    <h2>1. Founder’s Statement</h2>
+    <p>
+      At Astra AI, we believe the next era of technology isn’t just about intelligence—it’s about integration.
+      My mission is to bridge the gap between world-class distributed systems and AI that truly understands
+      the human experience.
+    </p>
+    <p>
+      My engineering philosophy is rooted in <span class="label">Science Engineering</span>. Drawing from my background at
+      Google and Microsoft, I approach AI development as a systems architect. By implementing
+      <span class="label">Job Safety Analysis (JSA)</span> protocols into the AI lifecycle, I ensure that our systems—like Astra—
+      are built on a foundation of reliability and ethical security. We aren’t just building software;
+      we are engineering the future of human–AI collaboration.
+    </p>
+
+    <h2>2. Technical Core &amp; Performance</h2>
+    <p>These are the “hard truths” of the Astra AI infrastructure:</p>
+    <h3>The 40% Performance Delta</h3>
+    <p>
+      By moving away from standard Python wrappers and architecting a custom <span class="label">Go-based concurrency engine</span>,
+      I have reduced end-to-end latency by 40%.
+    </p>
+
+    <h3>The JSA Shield</h3>
+    <p>
+      A pioneered safety layer that treats AI outputs as high-stakes industrial tasks. This
+      <span class="label">safety-native</span> gate mitigates hallucinations and ensures enterprise-grade trust.
+    </p>
+
+    <h3>Infrastructure</h3>
+    <p>
+      High-throughput plumbing utilizing asynchronous worker pools, semantic caching, and
+      <span class="label">RAG (Retrieval-Augmented Generation)</span> for persistent emotional intelligence.
+    </p>
+
+    <h2>3. Validated Competence (The Evidence)</h2>
+
+    <h3>Go / Golang Concurrency</h3>
+    <p>
+      <span class="label">Validation:</span> Verified technical certifications (open source &amp; industry standard).<br />
+      <span class="label">Implementation:</span> Developed asynchronous worker pools and goroutine management to achieve
+      sub-2-second response times.
+    </p>
+
+    <h3>Safety Engineering</h3>
+    <p>
+      <span class="label">Validation:</span> Professional JSA (Job Safety Analysis) training.<br />
+      <span class="label">Implementation:</span> Built the <span class="label">JSA Shield</span> logic gate, ensuring every AI output passes through
+      a real-time hazard-mitigation audit.
+    </p>
+
+    <h3>Cloud Architecture</h3>
+    <p>
+      <span class="label">Validation:</span> Big Tech pedigree (Google / Microsoft experience).<br />
+      <span class="label">Implementation:</span> Designed a scalable, enterprise-grade “nervous system” for Astra that prioritizes
+      data integrity and system uptime.
+    </p>
+
+    <h2>4. Purpose &amp; Mission</h2>
+    <p>The purpose of Astra AI is to solve the <span class="label">Trust and Speed Gap</span>.</p>
+    <ul>
+      <li><span class="label">Predictable Intelligence:</span> Moving AI from a “black box” to a transparent, auditable system.</li>
+      <li><span class="label">Human Alignment:</span> Creating Astra, an emotionally intelligent entity that builds persistent relationships.</li>
+      <li><span class="label">Efficiency:</span> Proving that Science Engineering results in higher profit margins and lower compute costs.</li>
+    </ul>
+
+    <h2>5. The Pioneer’s Mantra</h2>
+    <blockquote>
+      “I am not looking for permission; I am providing proof. The logic doesn’t care where I started; it only cares that the system works. My poverty was my stress test; my architecture is my result.”
+    </blockquote>
+  </div>
+</body>
+</html>
